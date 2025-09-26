@@ -40,7 +40,7 @@ An intelligent codebase analysis and refactoring system that helps improve code 
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd code-refactoring-agent
+   cd code-sage-project
    ```
 
 2. **Run the setup script**:
